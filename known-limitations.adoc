@@ -19,3 +19,10 @@ Las limitaciones conocidas identifican plataformas, dispositivos o funciones que
 == Se requieren permisos de operador
 
 NetApp Workload Factory para EDA requiere permisos de operador para funcionar correctamente.
+
+
+
+[[latency-breakdown-for-dp-volumes]]
+== Desglose de la latencia de los volúmenes DP
+
+El desglose de componentes en el análisis básico de latencia no está disponible para los volúmenes de protección de datos (DP).
